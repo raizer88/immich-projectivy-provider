@@ -7,6 +7,8 @@
 that shows photos from your self-hosted [Immich](https://immich.app) server as the launcher wallpaper
 on Android TV / Fire TV (FireOS 7.x, Android 9, 32-bit userspace).
 
+The plugin is compatible with Immich **v3 and v4** (v4.0.0 tested on Fire TV).
+
 ## Why a dedicated plugin is needed
 
 Projectivy downloads the wallpaper URL itself, but it **cannot send custom headers**.
@@ -57,7 +59,7 @@ and `asset.view` for previews, plus `asset.download` for full-resolution origina
 ## Requirements
 
 - **Projectivy Launcher Premium** (required for plugins).
-- An **Immich** server (v3) reachable from the Fire TV on the local network.
+- An **Immich** server (v3 or v4) reachable from the Fire TV on the local network.
 - An **Immich API key** with these permissions: **`album.read`**, **`asset.read`**,
   **`asset.view`** (add **`asset.download`** for full-resolution modes).
 
@@ -129,7 +131,7 @@ them, set the same value in **Projectivy → Appearance → Wallpaper → change
 Below 15 seconds the launcher's minimum still applies. *Nothing is simulated*: the value only takes
 effect if aligned with Projectivy's setting.
 
-## Immich APIs used (verified against the OpenAPI v3.x spec)
+## Immich APIs used (verified against the OpenAPI v3.x and v4.0.0 specs)
 
 - `GET  /api/albums` — album list
 - `POST /api/search/metadata` — asset search (recent, favorites, album; `filter` + `orderBy` + `size`)
@@ -198,6 +200,8 @@ Plugin **wallpaper provider** per [Projectivy Launcher](https://play.google.com/
 che mostra le foto del tuo server [Immich](https://immich.app) self-hosted come sfondo del launcher
 su Android TV / Fire TV (FireOS 7.x, Android 9, userspace a 32 bit).
 
+Il plugin è compatibile con Immich **v3 e v4** (v4.0.0 testata su Fire TV).
+
 ## Perché serve un plugin dedicato
 
 Projectivy scarica da sé l'URL del wallpaper, ma **non può inviare header personalizzati**.
@@ -249,7 +253,7 @@ scadenza breve: è questo che rende la chiave-in-processo degna del codice in pi
 ## Requisiti
 
 - **Projectivy Launcher Premium** (necessario per i plugin).
-- Un server **Immich** (v3) raggiungibile dal Fire TV sulla rete locale.
+- Un server **Immich** (v3 o v4) raggiungibile dal Fire TV sulla rete locale.
 - Una **API key Immich** con questi permessi: **`album.read`**, **`asset.read`**,
   **`asset.view`** (aggiungi **`asset.download`** per le modalità a piena risoluzione).
 
@@ -325,7 +329,7 @@ e mostrata, ma non può forzare una rotazione più veloce del minimo del launche
 vale comunque il minimo del launcher. *Non viene simulato nulla*: il valore ha effetto solo
 se allineato all'impostazione di Projectivy.
 
-## API Immich usate (verificate sullo spec OpenAPI v3.x)
+## API Immich usate (verificate sugli spec OpenAPI v3.x e v4.0.0)
 
 - `GET  /api/albums` — elenco album
 - `POST /api/search/metadata` — ricerca asset (recenti, preferiti, album; filtro `filter` + `orderBy` + `size`)
